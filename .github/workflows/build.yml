@@ -79,7 +79,7 @@ jobs:
           import android.webkit.WebViewClient;
 
           public class MainActivity extends Activity {
-              private static final String URL = "https://tanafos.freedev.app/tanafos/"
+              private static final String URL = "https://tanafos.freedev.app/tanafos/";
               private WebView web;
               private ValueCallback<Uri[]> picker;
 
